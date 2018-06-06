@@ -1,1 +1,1 @@
-Method Data Science, LLC
+© 2018 Method Data Science LLC
